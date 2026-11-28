@@ -1,0 +1,48 @@
+﻿sistema,linea,tramo,orden_estacion,estacion,avenidas_cercanas,sector,municipio,tipo_estacion,fecha_inauguracion,conexion_transferencia
+Metro,Línea 1,Tramo 1A,1,Mamá Tingó,Av. Charles de Gaulle / Av. Hermanas Mirabal,Villa Mella,Santo Domingo Norte,Elevada,2009-01-29,Ninguna
+Metro,Línea 1,Tramo 1A,2,Gregorio Urbano Gilbert,Av. Hermanas Mirabal,Ensanche La Paz / El Edén,Santo Domingo Norte,Elevada,2009-01-29,Ninguna
+Metro,Línea 1,Tramo 1A,3,Gregorio Luperón,Av. Hermanas Mirabal,Los Cerros de Buena Vista,Santo Domingo Norte,Elevada,2009-01-29,Ninguna
+Metro,Línea 1,Tramo 1A,4,José Francisco Peña Gómez,Av. Hermanas Mirabal,Los Guaricanos,Santo Domingo Norte,Elevada,2009-01-29,Ninguna
+Metro,Línea 1,Tramo 1A,5,Hermanas Mirabal,Av. Hermanas Mirabal,Parque Mirador Norte,Santo Domingo Norte,Elevada,2009-01-29,Ninguna
+Metro,Línea 1,Tramo 1A,6,Generalísimo Máximo Gómez,Av. Máximo Gómez / Av. Hermanas Mirabal,La Isabela,Santo Domingo Norte / Distrito Nacional,Superficial,2009-01-29,Ninguna
+Metro,Línea 1,Tramo 1A,7,Los Taínos,Av. Nicolás de Ovando / Av. Máximo Gómez,Villas Agrícolas,Distrito Nacional,Subterránea,2009-01-29,Ninguna
+Metro,Línea 1,Tramo 1A,8,Pedro Livio Cedeño,Av. Pedro Livio Cedeño / Av. Máximo Gómez,Ensanche La Fe / Cementerio Nacional,Distrito Nacional,Subterránea,2009-01-29,Ninguna
+Metro,Línea 1,Tramo 1A,9,Manuel Arturo Peña Batlle,Calle Peña Batlle / Av. Máximo Gómez,Villa Juana,Distrito Nacional,Subterránea,2009-01-29,Ninguna
+Metro,Línea 1,Tramo 1A,10,Juan Pablo Duarte,Av. John F. Kennedy / Av. Máximo Gómez,Miraflores / Villa Juana / Centro Olímpico,Distrito Nacional,Subterránea,2009-01-29,Metro Línea 2 (Juan Pablo Duarte)
+Metro,Línea 1,Tramo 1A,11,Profesor Juan Bosch,Av. 27 de Febrero / Av. Máximo Gómez,Gazcue / Don Bosco,Distrito Nacional,Subterránea,2009-01-29,Ninguna
+Metro,Línea 1,Tramo 1A,12,Casandra Damirón,Av. Máximo Gómez / Calle Pedro Henríquez Ureña,Gazcue / Plaza de la Cultura,Distrito Nacional,Subterránea,2009-01-29,Ninguna
+Metro,Línea 1,Tramo 1A,13,Joaquín Balaguer,Av. Máximo Gómez / Av. Bolívar,Gazcue (Ministerio de Educación),Distrito Nacional,Subterránea,2009-01-29,Ninguna
+Metro,Línea 1,Tramo 1A,14,Amín Abel Hasbún,Av. Correa y Cidrón / Av. José Contreras,Ciudad Universitaria (UASD),Distrito Nacional,Subterránea,2009-01-29,Ninguna
+Metro,Línea 1,Tramo 1A,15,Francisco Alberto Caamaño Deñó,Av. Abraham Lincoln / Av. Correa y Cidrón,Mata Hambre / Ciudad Universitaria,Distrito Nacional,Subterránea,2009-01-29,Ninguna
+Metro,Línea 1,Tramo 1A,16,Centro de los Héroes,Av. Jiménez Moya / Av. Independencia,Centro de los Héroes (La Feria),Distrito Nacional,Subterránea,2009-01-29,Ninguna
+Metro,Línea 2,Tramo 2C,1,Pablo Adón Guzmán,Autopista Duarte Km 14 (Entrada de Los Alcarrizos),Los Alcarrizos,Los Alcarrizos,Elevada,2026-02-24,Teleférico Línea 2 (Los Alcarrizos)
+Metro,Línea 2,Tramo 2C,2,Freddy Gatón Arce,Autopista Duarte Km 14,Los Alcarrizos / Altos de Arroyo Hondo,Los Alcarrizos / Santo Domingo Oeste,Elevada,2026-02-24,Ninguna
+Metro,Línea 2,Tramo 2C,3,27 de Febrero,Autopista Duarte Km 13 / Prolongación Av. 27 de Febrero,Alameda / Las Caobas,Santo Domingo Oeste,Elevada,2026-02-24,Ninguna
+Metro,Línea 2,Tramo 2C,4,Franklin Mieses Burgos,Autopista Duarte / Av. Monumental,Los Girasoles / Alameda,Santo Domingo Oeste,Elevada,2026-02-24,Ninguna
+Metro,Línea 2,Tramo 2C,5,Pedro Martínez,Autopista Duarte Km 9½ / Av. Los Beisbolistas,Los Ríos / Herrera,Santo Domingo Oeste,Elevada,2026-02-24,Ninguna
+Metro,Línea 2,Tramo 2A,6,María Montez,Autopista Duarte Km 9 / Av. Gregorio Luperón,Herrera / Los Ríos,Santo Domingo Oeste / Distrito Nacional,Subterránea,2013-04-01,Ninguna
+Metro,Línea 2,Tramo 2A,7,Pedro Francisco Bonó,Av. Núñez de Cáceres / Av. John F. Kennedy,Los Prados / San Gerónimo,Distrito Nacional,Subterránea,2013-04-01,Ninguna
+Metro,Línea 2,Tramo 2A,8,Francisco Gregorio Billini,Calle Dr. Defilló / Av. John F. Kennedy,Los Prados / Ensanche Quisqueya,Distrito Nacional,Subterránea,2013-04-01,Ninguna
+Metro,Línea 2,Tramo 2A,9,Ulises Francisco Espaillat,Av. Winston Churchill / Av. John F. Kennedy,Ensanche Paraíso / Piantini,Distrito Nacional,Subterránea,2013-04-01,Ninguna
+Metro,Línea 2,Tramo 2A,10,Pedro Mir,Av. Abraham Lincoln / Av. John F. Kennedy,Ensanche Naco / Ensanche La Fe,Distrito Nacional,Subterránea,2013-04-01,Ninguna
+Metro,Línea 2,Tramo 2A,11,Freddy Beras Goico,Av. Lope de Vega / Av. John F. Kennedy,Ensanche Naco / Ensanche La Fe,Distrito Nacional,Subterránea,2013-04-01,Ninguna
+Metro,Línea 2,Tramo 2A,12,Juan Ulises García Saleta,Av. Ortega y Gasset / Av. John F. Kennedy,Ensanche Kennedy / Miraflores,Distrito Nacional,Subterránea,2013-04-01,Ninguna
+Metro,Línea 2,Tramo 2A,13,Juan Pablo Duarte,Av. John F. Kennedy / Av. Máximo Gómez,Miraflores / Villa Juana / Centro Olímpico,Distrito Nacional,Subterránea,2013-04-01,Metro Línea 1 (Juan Pablo Duarte)
+Metro,Línea 2,Tramo 2A,14,Coronel Rafael Tomás Fernández Domínguez,Av. San Martín / Av. Expreso V Centenario,Villa Juana,Distrito Nacional,Subterránea,2013-04-01,Ninguna
+Metro,Línea 2,Tramo 2A,15,Mauricio Báez,Av. Expreso V Centenario / Calle Mauricio Báez,Villa Juana,Distrito Nacional,Subterránea,2013-04-01,Ninguna
+Metro,Línea 2,Tramo 2A,16,Ramón Cáceres,Av. Juan Pablo Duarte / Av. Padre Castellanos,Villa Consuelo / Mejoramiento Social,Distrito Nacional,Subterránea,2013-04-01,Ninguna
+Metro,Línea 2,Tramo 2A,17,Horacio Vásquez,Av. Josefa Brea / Av. Padre Castellanos,Mejoramiento Social / María Auxiliadora,Distrito Nacional,Subterránea,2013-04-01,Ninguna
+Metro,Línea 2,Tramo 2A,18,Manuel de Jesús Galván,Calle Albert Thomas / Av. Padre Castellanos,María Auxiliadora / Ensanche Luperón,Distrito Nacional,Subterránea,2013-04-01,Ninguna
+Metro,Línea 2,Tramo 2A,19,Eduardo Brito,Av. Francisco del Rosario Sánchez / Av. Padre Castellanos,Gualey / Ensanche Espaillat / Los Guandules,Distrito Nacional,Subterránea,2013-04-01,Teleférico Línea 1 (Gualey)
+Metro,Línea 2,Tramo 2B,20,Ercilia Pepín,Av. Venezuela / Av. San Vicente de Paúl,Ensanche Ozama / Los Mina,Santo Domingo Este,Subterránea,2018-08-08,Ninguna
+Metro,Línea 2,Tramo 2B,21,Rosa Duarte,Av. Fernández de Navarrete / Av. San Vicente de Paúl,Los Mina / Katanga,Santo Domingo Este,Subterránea,2018-08-08,Ninguna
+Metro,Línea 2,Tramo 2B,22,Trina de Moya de Vásquez,Calle Trina de Moya / Av. San Vicente de Paúl,Los Mina / Alma Rosa,Santo Domingo Este,Subterránea,2018-08-08,Ninguna
+Metro,Línea 2,Tramo 2B,23,Concepción Bona,Carretera Mella / Av. San Vicente de Paúl,Cancino / Alma Rosa (Megacentro),Santo Domingo Este,Subterránea,2018-08-08,Ninguna
+Teleférico,Línea 1 (T1),T1,1,Gualey,Av. Francisco del Rosario Sánchez / Calle Respaldo 17,Gualey,Distrito Nacional,Aérea (Teleférico),2018-05-23,Metro Línea 2 (Eduardo Brito)
+Teleférico,Línea 1 (T1),T1,2,Los Tres Brazos,Av. Prolongación Venezuela / Calle Respaldo 4,Los Tres Brazos,Santo Domingo Este,Aérea (Teleférico),2018-05-23,Ninguna
+Teleférico,Línea 1 (T1),T1,3,Sabana Perdida,Av. Los Restauradores,Sabana Perdida,Santo Domingo Norte,Aérea (Teleférico),2018-05-23,Ninguna
+Teleférico,Línea 1 (T1),T1,4,Charles de Gaulle,Av. Charles de Gaulle,Sabana Perdida / Brisa del Este,Santo Domingo Norte,Aérea (Teleférico),2018-05-23,Ninguna
+Teleférico,Línea 2 (T2),T2,1,Los Alcarrizos,Autopista Duarte Km 14 (Entrada de Los Alcarrizos),Los Alcarrizos,Los Alcarrizos,Aérea (Teleférico),2023-05-01,Metro Línea 2C (Pablo Adón Guzmán)
+Teleférico,Línea 2 (T2),T2,2,Las Toronjas,Calle Duarte / Sector Las Toronjas,Los Alcarrizos (Las Toronjas),Los Alcarrizos,Aérea (Teleférico),2023-05-01,Ninguna
+Teleférico,Línea 2 (T2),T2,3,Puente Blanco,Calle Duarte / Puente Blanco,Los Alcarrizos (Puente Blanco),Los Alcarrizos,Aérea (Teleférico),2023-05-01,Ninguna
+Teleférico,Línea 2 (T2),T2,4,Los Americanos,Av. Nuevo Camino / Sector Los Americanos,Los Alcarrizos (Los Americanos / Los Ángeles),Los Alcarrizos,Aérea (Teleférico),2023-05-01,Ninguna
