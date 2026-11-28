@@ -1,0 +1,28 @@
+﻿periodo_anual,nivel_agregacion,sistema,codigo_corredor,corredor_operador,origen_dato,pasajeros_anuales,efectivo_anual,tarjeta_sd_go_anual,tarjeta_emv_anual,recaudacion_anual,promedio_diario_habil,buses_promedio_habil,meses_cubiertos,anio_completo
+2024,Consolidado_Operador,OMSA (Reporte INTRANT),OMSA_INTRANT,OMSA (Consolidado INTRANT),Real,1750439,,,,,11462.0,,6,False
+2024,Consolidado_Regional,OMSA - Regionales (Memoria 2023),OMSA_SD_TOT,OMSA Regional Santo Domingo (Total Memoria),Real,9055487,,,,135832305.0,,,6,False
+2024,Corredor,OMSA (Reporte INTRANT),OMSA_KM9,OMSA (Alimentadora Km 9),Real,717944,,,,,2756.8333333333335,,6,False
+2024,Corredor,OMSA - Corredores Santo Domingo,OMSA_C01,OMSA C-1: Av. 27 de Febrero (Las Caobas),Estimado_Modelo,1131936,1131936.0,0.0,0.0,16979040.0,7411.666666666667,,6,False
+2024,Corredor,OMSA - Corredores Santo Domingo,OMSA_C02,OMSA C-2: Av. Hipódromo Quinto Centenario,Estimado_Modelo,543330,543330.0,0.0,0.0,8149950.0,3557.6666666666665,,6,False
+2024,Corredor,OMSA - Corredores Santo Domingo,OMSA_C04,OMSA C-4: Km 9 ½ Autopista Duarte,Estimado_Modelo,769716,769716.0,0.0,0.0,11545740.0,5039.833333333333,,6,False
+2024,Corredor,OMSA - Corredores Santo Domingo,OMSA_C05,OMSA C-5: Av. de la Pista (El Tamarindo e Invivienda),Estimado_Modelo,588608,588608.0,0.0,0.0,8829120.0,3854.1666666666665,,6,False
+2024,Corredor,OMSA - Corredores Santo Domingo,OMSA_C06,OMSA C-6: Carretera Hato Nuevo / Los Alcarrizos,Estimado_Modelo,633884,633884.0,0.0,0.0,9508260.0,4150.5,,6,False
+2024,Corredor,OMSA - Corredores Santo Domingo,OMSA_C08,OMSA C-8: La Barquita,Estimado_Modelo,407496,407496.0,0.0,0.0,6112440.0,2668.3333333333335,,6,False
+2024,Corredor,OMSA - Corredores Santo Domingo,OMSA_C10,OMSA C-10: Km 13 Carretera Sánchez (Haina),Estimado_Modelo,679162,679162.0,0.0,0.0,10187430.0,4446.833333333333,,6,False
+2024,Corredor,OMSA - Corredores Santo Domingo,OMSA_C12,OMSA C-12: Los Ríos (Av. Juan María Lora Fernández),Estimado_Modelo,362220,362220.0,0.0,0.0,5433300.0,2372.0,,6,False
+2024,Corredor,OMSA - Corredores Santo Domingo,OMSA_C14,OMSA C-14: Corredor Naco,Estimado_Modelo,407496,407496.0,0.0,0.0,6112440.0,2668.3333333333335,,6,False
+2024,Corredor,OMSA - Corredores Santo Domingo,OMSA_C16,OMSA C-16: Corredor Mamá Tingó,Estimado_Modelo,498051,498051.0,0.0,0.0,7470765.0,3261.1666666666665,,6,False
+2024,Corredor,OMSA - Corredores Santo Domingo,OMSA_C18,OMSA C-18: Corredor Juan Bosch,Estimado_Modelo,407496,407496.0,0.0,0.0,6112440.0,2668.3333333333335,,6,False
+2024,Corredor,OMSA - Corredores Santo Domingo,OMSA_C20,OMSA C-20: Corredor Olímpico,Estimado_Modelo,316942,316942.0,0.0,0.0,4754130.0,2075.3333333333335,,6,False
+2024,Corredor,OMSA - Corredores Santo Domingo,OMSA_C31,OMSA C-31: Corredor Luperón,Estimado_Modelo,407496,407496.0,0.0,0.0,6112440.0,2668.3333333333335,,6,False
+2024,Corredor,OMSA - Corredores Santo Domingo,OMSA_C33,OMSA C-33: Corredor Bolívar,Estimado_Modelo,362220,362220.0,0.0,0.0,5433300.0,2372.0,,6,False
+2024,Corredor,OMSA - Corredores Santo Domingo,OMSA_C34,OMSA C-34: Corredor Cruz Jiminián,Estimado_Modelo,271665,271665.0,0.0,0.0,4074975.0,1778.5,,6,False
+2024,Corredor,OMSA - Corredores Santo Domingo,OMSA_C35,OMSA C-35: Corredor Duarte,Estimado_Modelo,543330,543330.0,0.0,0.0,8149950.0,3557.6666666666665,,6,False
+2024,Corredor,OMSA - Corredores Santo Domingo,OMSA_T2H,OMSA T2-Huacalito: Teleférico Alcarrizos - Huacalito,Estimado_Modelo,316942,0.0,316942.0,0.0,4754130.0,2075.3333333333335,,6,False
+2024,Corredor,OMSA - Corredores Santo Domingo,OMSA_T2K,OMSA T2-Km9: Teleférico Alcarrizos - Km 9 Aut. Duarte,Estimado_Modelo,407496,0.0,407496.0,0.0,6112440.0,2668.3333333333335,,6,False
+2024,Corredor,SITP - Corredores,CCG,Corredor Charles de Gaulle (CCG),Real,3204243,2647308.0,475133.0,81802.0,,20225.333333333332,56.333333333333336,6,False
+2024,Corredor,SITP - Corredores,CIN,Corredor Independencia (CIN),Estimado_Modelo,6199369,0.0,4029591.0,2169778.0,216977915.0,40000.0,59.833333333333336,6,False
+2024,Corredor,SITP - Corredores,CNC,Corredor Núñez de Cáceres (CNC),Real,1531014,918600.0,453354.0,159060.0,,10530.166666666666,22.333333333333332,6,False
+2024,Corredor,SITP - Corredores,CWC,Corredor Winston Churchill (CWC),Real,2392169,1687887.0,524572.0,179710.0,,16489.0,39.0,6,False
+2024,Regional,OMSA - Regionales (Memoria 2023),OMSA_BAR,OMSA Regional Barahona,Real,68822,,,,1032330.0,,,6,False
+2024,Regional,OMSA - Regionales (Memoria 2023),OMSA_STGO,OMSA Regional Santiago,Real,700119,,,,10501785.0,,,6,False

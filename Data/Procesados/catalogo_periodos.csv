@@ -1,0 +1,8 @@
+﻿fuente,periodo_disponible,nivel_geografico
+Calidad de vida,corte sin fecha,municipio
+SITP,mensual; enero-junio 2024,corredor/regional/consolidado
+Empleo OTE,trimestral; Q1-Q3 2026,sin zona en el archivo
+Fallecimientos,anual; 2016-2025,provincia
+Estaciones Metro/Teleférico,inventario estático,estación/municipio
+Peaje Metro,mensual; 2018-2026,estación/línea
+Tráfico por hora,mensual por hora; 2023-2026,hora/línea/sistema

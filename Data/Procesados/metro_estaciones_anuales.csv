@@ -1,0 +1,371 @@
+﻿periodo_anual,ESTaCIONES,LINEa,estacion_clave,linea_clave,laborables_anual,sabados_anual,festivos_anual,meses_cubiertos,anio_completo
+2018,Casandra Damiron,1,casandra damiron,metro-1,12324369,1211614,770028,12,True
+2018,Centro de los Heroes,1,centro de los heroes,metro-1,37070838,4851299,2588604,12,True
+2018,Cnel  Rafael Fernandez,2,cnel rafael fernandez,metro-2,8570430,828923,443490,12,True
+2018,Concepcion Bona,2,concepcion bona,metro-2,4766654,779386,529299,5,False
+2018,Eduardo Brito,2,eduardo brito,metro-2,22487611,3237021,2278468,12,True
+2018,Ercilia Pepin,2,ercilia pepin,metro-2,1155656,180609,142304,5,False
+2018,Francisco G  Billini,2,francisco g billini,metro-2,7336057,825728,482136,12,True
+2018,Francisco a  Caamano,1,francisco a caamano,metro-1,12038892,1299951,609887,12,True
+2018,Freddy Beras G,2,freddy beras g,metro-2,13485056,1425183,727400,12,True
+2018,Gregorio Luperon,1,gregorio luperon,metro-1,11043814,1531195,1044826,12,True
+2018,Gregorio U  Gilbert,1,gregorio u gilbert,metro-1,13790592,1980591,1389909,12,True
+2018,Hermanas Mirabal,1,hermanas mirabal,metro-1,7307236,919321,545978,12,True
+2018,Horacio Vasquez,2,horacio vasquez,metro-2,4255137,602103,415355,12,True
+2018,Joaquin Balaguer,1,joaquin balaguer,metro-1,20337272,2356211,1506111,12,True
+2018,Juan Bosch,1,juan bosch,metro-1,13768712,2133240,1419312,12,True
+2018,Juan Pablo Duarte,1,juan pablo duarte,metro-1,7996384,1176196,871027,12,True
+2018,Juan Pablo Duarte L2,2,juan pablo duarte l2,metro-2,3943255,571641,411984,12,True
+2018,Juan U  Garcia Saleta,2,juan u garcia saleta,metro-2,7302404,815520,467716,12,True
+2018,Los Tainos,1,los tainos,metro-1,20154669,2904220,1978127,12,True
+2018,Mama tingo,1,mama tingo,metro-1,48614247,7306929,5261922,12,True
+2018,Manuel de J  Galvan,2,manuel de j galvan,metro-2,8138437,1038644,752230,12,True
+2018,Maria Montez,2,maria montez,metro-2,43962778,6221297,4438172,12,True
+2018,Mauricio Baez,2,mauricio baez,metro-2,5027869,591932,389281,12,True
+2018,Maximo Gomez,1,maximo gomez,metro-1,4093445,535216,401557,12,True
+2018,Pedro F  Bono,2,pedro f bono,metro-2,9992674,1189647,516673,12,True
+2018,Pedro Livio Cedeno,1,pedro livio cedeno,metro-1,4906771,624958,355064,12,True
+2018,Pedro Mir,2,pedro mir,metro-2,16004028,2203266,1562070,12,True
+2018,Pena Batlle,1,pena batlle,metro-1,9806971,1350198,808518,12,True
+2018,Pena Gomez,1,pena gomez,metro-1,15199929,2382328,1792547,12,True
+2018,Ramon Caceres,2,ramon caceres,metro-2,6269408,967817,588409,12,True
+2018,Rosa Duarte,2,rosa duarte,metro-2,1470557,234633,181308,5,False
+2018,Trina de Moya,2,trina de moya,metro-2,1060988,142288,99324,5,False
+2018,Ulises f  Espaillat,2,ulises f espaillat,metro-2,14411504,1545695,732189,12,True
+2018,amin abel,1,amin abel,metro-1,26144471,2472612,695672,12,True
+2019,Casandra Damiron,1,casandra damiron,metro-1,13763662,1328970,645555,12,True
+2019,Centro de los Heroes,1,centro de los heroes,metro-1,40288931,5079887,2819514,12,True
+2019,Cnel  Rafael Fdez  D,2,cnel rafael fdez d,metro-2,10262152,1012543,548331,9,False
+2019,Cnel  Rafael Fernandez,2,cnel rafael fernandez,metro-2,829167,73768,51811,3,False
+2019,Concepcion Bona,2,concepcion bona,metro-2,32142142,4756070,3299702,12,True
+2019,Eduardo Brito,2,eduardo brito,metro-2,10441280,1706898,1450960,12,True
+2019,Ercilia Pepin,2,ercilia pepin,metro-2,7628994,1115489,892638,12,True
+2019,Francisco Caamano,1,francisco caamano,metro-1,12968082,1378982,651703,9,False
+2019,Francisco G  Billini,2,francisco g billini,metro-2,8341590,950792,564357,12,True
+2019,Francisco a  Caamano,1,francisco a caamano,metro-1,1098442,104481,60758,3,False
+2019,Freddy Beras G,2,freddy beras g,metro-2,17704876,1857098,982119,12,True
+2019,Gregorio Luperon,1,gregorio luperon,metro-1,11447057,1608288,1120079,12,True
+2019,Gregorio U  Gilbert,1,gregorio u gilbert,metro-1,15044507,2199897,1552533,12,True
+2019,Hermanas Mirabal,1,hermanas mirabal,metro-1,8084010,983575,589436,12,True
+2019,Horacio Vasquez,2,horacio vasquez,metro-2,4768906,689353,500512,12,True
+2019,Joaquin Balaguer,1,joaquin balaguer,metro-1,22357412,2621523,1753852,12,True
+2019,Juan Bosch,1,juan bosch,metro-1,14123890,2208089,1576307,12,True
+2019,Juan P  Duarte,1,juan p duarte,metro-1,7752609,1127366,856195,9,False
+2019,Juan P  Duarte L2,2,juan p duarte l2,metro-2,5429022,796981,590604,9,False
+2019,Juan Pablo Duarte,1,juan pablo duarte,metro-1,638071,83601,90341,3,False
+2019,Juan Pablo Duarte L2,2,juan pablo duarte l2,metro-2,434710,57282,61420,3,False
+2019,Juan U  Garcia S,2,juan u garcia s,metro-2,9111379,1001900,601327,9,False
+2019,Juan U  Garcia Saleta,2,juan u garcia saleta,metro-2,730547,74393,62222,3,False
+2019,Los Tainos,1,los tainos,metro-1,21977784,3155076,2192186,12,True
+2019,Mama Tingo,1,mama tingo,metro-1,44764394,6738278,4861109,9,False
+2019,Mama tingo,1,mama tingo,metro-1,3658699,498527,469337,3,False
+2019,Manuel de J  Galvan,2,manuel de j galvan,metro-2,649146,82646,81123,3,False
+2019,Manuel de Js  Galvan,2,manuel de js galvan,metro-2,7758935,1120780,842803,9,False
+2019,Maria Montez,2,maria montez,metro-2,52001455,7504937,5803898,12,True
+2019,Mauricio Baez,2,mauricio baez,metro-2,5713614,755419,486795,12,True
+2019,Maximo Gomez,1,maximo gomez,metro-1,4500118,599543,477097,12,True
+2019,Pedro F  Bono,2,pedro f bono,metro-2,12188527,1442364,675748,12,True
+2019,Pedro L  Cedeno,1,pedro l cedeno,metro-1,4715232,605704,334418,9,False
+2019,Pedro Livio Cedeno,1,pedro livio cedeno,metro-1,389486,45567,31763,3,False
+2019,Pedro Mir,2,pedro mir,metro-2,18658959,2552426,1873836,12,True
+2019,Pena Batlle,1,pena batlle,metro-1,10579904,1425498,860012,12,True
+2019,Pena Gomez,1,pena gomez,metro-1,16240906,2549185,1932514,12,True
+2019,Ramon Caceres,2,ramon caceres,metro-2,7589360,1226884,736688,12,True
+2019,Rosa Duarte,2,rosa duarte,metro-2,9750534,1459775,1147828,12,True
+2019,Trina de Moya,2,trina de moya,metro-2,7693746,886198,629456,12,True
+2019,Ulises F  Espaillat,2,ulises f espaillat,metro-2,15985012,1758015,833971,9,False
+2019,Ulises f  Espaillat,2,ulises f espaillat,metro-2,1308383,128344,77421,3,False
+2019,amin abel,1,amin abel,metro-1,33226270,2938743,788240,12,True
+2020,Casandra Damiron,1,casandra damiron,metro-1,6416292,602616,309322,12,True
+2020,Centro de los Heroes,1,centro de los heroes,metro-1,19155745,2349932,1419780,12,True
+2020,Cnel  Rafael Fdez  D,2,cnel rafael fdez d,metro-2,5472598,594506,304566,12,True
+2020,Concepcion Bona,2,concepcion bona,metro-2,17722308,2725461,1865759,12,True
+2020,Eduardo Brito,2,eduardo brito,metro-2,5535836,934951,784797,12,True
+2020,Ercilia Pepin,2,ercilia pepin,metro-2,4076670,624898,499594,12,True
+2020,Francisco Caamano,1,francisco caamano,metro-1,6351145,615435,306002,12,True
+2020,Francisco G  Billini,2,francisco g billini,metro-2,4159971,495266,300526,12,True
+2020,Freddy Beras G,2,freddy beras g,metro-2,8705238,1042407,555265,12,True
+2020,Gregorio Luperon,1,gregorio luperon,metro-1,5991333,866644,583449,12,True
+2020,Gregorio U  Gilbert,1,gregorio u gilbert,metro-1,7477407,1132258,809350,12,True
+2020,Hermanas Mirabal,1,hermanas mirabal,metro-1,4306546,547927,308535,12,True
+2020,Horacio Vasquez,2,horacio vasquez,metro-2,2508838,369685,255912,12,True
+2020,Joaquin Balaguer,1,joaquin balaguer,metro-1,10361107,1234579,811020,12,True
+2020,Juan Bosch,1,juan bosch,metro-1,7194347,1129506,812869,12,True
+2020,Juan P  Duarte,1,juan p duarte,metro-1,3959740,536960,422524,12,True
+2020,Juan P  Duarte L2,2,juan p duarte l2,metro-2,2993544,423670,312648,12,True
+2020,Juan U  Garcia S,2,juan u garcia s,metro-2,5215307,610692,355951,12,True
+2020,Los Tainos,1,los tainos,metro-1,11350244,1704092,1187698,12,True
+2020,Mama Tingo,1,mama tingo,metro-1,23522897,3648186,2680892,12,True
+2020,Manuel de Js  Galvan,2,manuel de js galvan,metro-2,4242097,643998,493728,12,True
+2020,Maria Montez,2,maria montez,metro-2,25888289,3898504,3076850,12,True
+2020,Mauricio Baez,2,mauricio baez,metro-2,2827666,397903,253984,12,True
+2020,Maximo Gomez,1,maximo gomez,metro-1,2483180,337920,254708,12,True
+2020,Pedro F  Bono,2,pedro f bono,metro-2,6338876,797515,349986,12,True
+2020,Pedro L  Cedeno,1,pedro l cedeno,metro-1,2681248,349212,197327,12,True
+2020,Pedro Mir,2,pedro mir,metro-2,9108868,1368658,912920,12,True
+2020,Pena Batlle,1,pena batlle,metro-1,5319173,760633,434979,12,True
+2020,Pena Gomez,1,pena gomez,metro-1,8315070,1355151,1007167,12,True
+2020,Ramon Caceres,2,ramon caceres,metro-2,4333256,765464,446478,12,True
+2020,Rosa Duarte,2,rosa duarte,metro-2,5124566,798805,631201,12,True
+2020,Trina de Moya,2,trina de moya,metro-2,4091636,507686,357665,12,True
+2020,Ulises F  Espaillat,2,ulises f espaillat,metro-2,8351619,991709,477865,12,True
+2020,amin abel,1,amin abel,metro-1,14218359,1145201,295100,12,True
+2021,Casandra Damiron,1,casandra damiron,metro-1,4425976,329258,229025,12,True
+2021,Centro de los Heroes,1,centro de los heroes,metro-1,13050244,1253808,902129,12,True
+2021,Cnel  Rafael Fdez  D,2,cnel rafael fdez d,metro-2,4270936,402016,235519,12,True
+2021,Concepcion Bona,2,concepcion bona,metro-2,13543076,1813943,1456357,12,True
+2021,Eduardo Brito,2,eduardo brito,metro-2,4305871,650536,606111,12,True
+2021,Ercilia Pepin,2,ercilia pepin,metro-2,3042599,436274,411436,12,True
+2021,Francisco Caamano,1,francisco caamano,metro-1,3319547,278866,188267,12,True
+2021,Francisco G  Billini,2,francisco g billini,metro-2,3172281,334603,225819,12,True
+2021,Freddy Beras G,2,freddy beras g,metro-2,6760120,733165,426369,12,True
+2021,Gregorio Luperon,1,gregorio luperon,metro-1,4700749,602940,461306,12,True
+2021,Gregorio U  Gilbert,1,gregorio u gilbert,metro-1,5490778,783392,645802,12,True
+2021,Hermanas Mirabal,1,hermanas mirabal,metro-1,3582748,394689,252022,12,True
+2021,Horacio Vasquez,2,horacio vasquez,metro-2,2170192,273513,210982,12,True
+2021,Joaquin Balaguer,1,joaquin balaguer,metro-1,7345303,743029,630327,12,True
+2021,Juan Bosch,1,juan bosch,metro-1,5912319,764447,584269,12,True
+2021,Juan P  Duarte,1,juan p duarte,metro-1,2913286,339703,300602,12,True
+2021,Juan P  Duarte L2,2,juan p duarte l2,metro-2,2379407,290880,252716,12,True
+2021,Juan U  Garcia S,2,juan u garcia s,metro-2,4321618,435800,268852,12,True
+2021,Los Tainos,1,los tainos,metro-1,8633454,1186580,949380,12,True
+2021,Mama Tingo,1,mama tingo,metro-1,15567527,2224517,1944499,12,True
+2021,Manuel de Js  Galvan,2,manuel de js galvan,metro-2,3564392,479473,404568,12,True
+2021,Maria Montez,2,maria montez,metro-2,17821348,2423761,2183827,12,True
+2021,Mauricio Baez,2,mauricio baez,metro-2,1980915,254844,189143,12,True
+2021,Maximo Gomez,1,maximo gomez,metro-1,2203193,263692,229799,12,True
+2021,Pedro F  Bono,2,pedro f bono,metro-2,4573312,480383,254558,12,True
+2021,Pedro L  Cedeno,1,pedro l cedeno,metro-1,2198584,241670,154557,12,True
+2021,Pedro Mir,2,pedro mir,metro-2,6957522,935077,734635,12,True
+2021,Pena Batlle,1,pena batlle,metro-1,3930536,482149,309490,12,True
+2021,Pena Gomez,1,pena gomez,metro-1,6524274,971184,816605,12,True
+2021,Ramon Caceres,2,ramon caceres,metro-2,3746745,586101,386051,12,True
+2021,Rosa Duarte,2,rosa duarte,metro-2,3919229,556758,517999,12,True
+2021,Trina de Moya,2,trina de moya,metro-2,2697214,334860,278031,12,True
+2021,Ulises F  Espaillat,2,ulises f espaillat,metro-2,5753084,666876,403014,12,True
+2021,amin abel,1,amin abel,metro-1,5110528,291839,161730,12,True
+2022,Casandra Damiron,1,casandra damiron,metro-1,12133084,982199,534045,12,True
+2022,Centro de los Heroes,1,centro de los heroes,metro-1,31423342,3778830,2015922,12,True
+2022,Cnel  Rafael Fdez  D,2,cnel rafael fdez d,metro-2,9263743,917835,476002,11,False
+2022,Concepcion Bona,2,concepcion bona,metro-2,31936689,4506794,3179238,11,False
+2022,Eduardo Brito,2,eduardo brito,metro-2,8875656,1435218,1192661,11,False
+2022,Ercilia Pepin,2,ercilia pepin,metro-2,7349231,1056068,846537,11,False
+2022,Francisco Caamano,1,francisco caamano,metro-1,9758670,878959,440087,12,True
+2022,Francisco G  Billini,2,francisco g billini,metro-2,6909755,748800,461789,11,False
+2022,Freddy Beras G,2,freddy beras g,metro-2,15614444,1686321,940983,11,False
+2022,Gregorio Luperon,1,gregorio luperon,metro-1,10937454,1465653,866165,12,True
+2022,Gregorio U  Gilbert,1,gregorio u gilbert,metro-1,14372496,2025147,1301411,12,True
+2022,Hermanas Mirabal,1,hermanas mirabal,metro-1,9114630,1047948,585668,12,True
+2022,Horacio Vasquez,2,horacio vasquez,metro-2,4325472,594411,420790,11,False
+2022,Joaquin Balaguer,1,joaquin balaguer,metro-1,18279358,2058855,1549863,12,True
+2022,Juan Bosch,1,juan bosch,metro-1,14608054,2037682,1430117,12,True
+2022,Juan P  Duarte,1,juan p duarte,metro-1,6955146,967768,761506,12,True
+2022,Juan P  Duarte L2,2,juan p duarte l2,metro-2,4850161,671496,529264,11,False
+2022,Juan U  Garcia S,2,juan u garcia s,metro-2,9062481,986419,590952,11,False
+2022,Los Tainos,1,los tainos,metro-1,19729669,2921512,2206289,12,True
+2022,Mama Tingo,1,mama tingo,metro-1,38830886,5788832,3874486,12,True
+2022,Manuel de Js  Galvan,2,manuel de js galvan,metro-2,7474687,1070013,822669,11,False
+2022,Maria Montez,2,maria montez,metro-2,39826021,5846359,4559231,11,False
+2022,Mauricio Baez,2,mauricio baez,metro-2,4570353,575493,365170,11,False
+2022,Maximo Gomez,1,maximo gomez,metro-1,4969080,719054,1005181,12,True
+2022,Pedro F  Bono,2,pedro f bono,metro-2,9396712,1019486,473564,11,False
+2022,Pedro L  Cedeno,1,pedro l cedeno,metro-1,4662988,560177,334627,12,True
+2022,Pedro Mir,2,pedro mir,metro-2,15480468,2197351,1565789,11,False
+2022,Pena Batlle,1,pena batlle,metro-1,8927806,1155204,658471,12,True
+2022,Pena Gomez,1,pena gomez,metro-1,15381738,2371907,1601514,12,True
+2022,Ramon Caceres,2,ramon caceres,metro-2,7315299,1204407,703696,11,False
+2022,Rosa Duarte,2,rosa duarte,metro-2,9045049,1348894,1106821,11,False
+2022,Trina de Moya,2,trina de moya,metro-2,6671698,783994,579029,11,False
+2022,Ulises F  Espaillat,2,ulises f espaillat,metro-2,14148247,1561529,818116,11,False
+2022,amin abel,1,amin abel,metro-1,16027822,1094868,447521,12,True
+2023,Casandra Damiron,1,casandra damiron,metro-1,13436094,1155122,626129,12,True
+2023,Centro de los Heroes,1,centro de los heroes,metro-1,33949488,3919753,2155926,12,True
+2023,Cnel  Rafael Fdez  D,2,cnel rafael fdez d,metro-2,11005664,1117313,575382,12,True
+2023,Concepcion Bona,2,concepcion bona,metro-2,39970851,5460155,3923903,12,True
+2023,Eduardo Brito,2,eduardo brito,metro-2,10121989,1663161,1453264,12,True
+2023,Ercilia Pepin,2,ercilia pepin,metro-2,9138296,1294863,1047979,12,True
+2023,Francisco Caamano,1,francisco caamano,metro-1,12608344,1141263,535586,12,True
+2023,Francisco G  Billini,2,francisco g billini,metro-2,8485145,905031,551457,12,True
+2023,Freddy Beras G,2,freddy beras g,metro-2,18547941,1965431,1157742,12,True
+2023,Gregorio Luperon,1,gregorio luperon,metro-1,11711788,1544371,1082443,12,True
+2023,Gregorio U  Gilbert,1,gregorio u gilbert,metro-1,15538087,2207128,1653246,12,True
+2023,Hermanas Mirabal,1,hermanas mirabal,metro-1,9586202,1130577,635190,12,True
+2023,Horacio Vasquez,2,horacio vasquez,metro-2,5053753,713854,507307,12,True
+2023,Joaquin Balaguer,1,joaquin balaguer,metro-1,20672623,2382270,1642430,12,True
+2023,Juan Bosch,1,juan bosch,metro-1,15309267,2173056,1617390,12,True
+2023,Juan P  Duarte,1,juan p duarte,metro-1,7689849,1043449,830026,12,True
+2023,Juan P  Duarte L2,2,juan p duarte l2,metro-2,6110307,811526,651385,12,True
+2023,Juan U  Garcia S,2,juan u garcia s,metro-2,10914946,1161203,731624,12,True
+2023,Los Tainos,1,los tainos,metro-1,20502480,2979122,2229689,12,True
+2023,Mama Tingo,1,mama tingo,metro-1,44762449,6363523,4843474,12,True
+2023,Manuel de Js  Galvan,2,manuel de js galvan,metro-2,8896769,1257566,1011765,12,True
+2023,Maria Montez,2,maria montez,metro-2,49709918,7057558,5483215,12,True
+2023,Mauricio Baez,2,mauricio baez,metro-2,5492145,706739,437700,12,True
+2023,Maximo Gomez,1,maximo gomez,metro-1,5433527,769326,601162,12,True
+2023,Pedro F  Bono,2,pedro f bono,metro-2,11449997,1188846,585652,12,True
+2023,Pedro L  Cedeno,1,pedro l cedeno,metro-1,4887708,597659,351925,12,True
+2023,Pedro Mir,2,pedro mir,metro-2,19408349,2596758,1949424,12,True
+2023,Pena Batlle,1,pena batlle,metro-1,9510713,1191209,692171,12,True
+2023,Pena Gomez,1,pena gomez,metro-1,16718403,2542806,2019476,12,True
+2023,Ramon Caceres,2,ramon caceres,metro-2,8378875,1395680,861251,12,True
+2023,Rosa Duarte,2,rosa duarte,metro-2,11520335,1723108,1428112,12,True
+2023,Trina de Moya,2,trina de moya,metro-2,8349813,935697,709362,12,True
+2023,Ulises F  Espaillat,2,ulises f espaillat,metro-2,17929673,1940329,1020567,12,True
+2023,amin abel,1,amin abel,metro-1,24196151,1798541,585782,12,True
+2024,Casandra Damirn,1,casandra damirn,metro-1,915465,74273,40821,1,False
+2024,Casandra Damiron,1,casandra damiron,metro-1,12699445,1108934,562940,11,False
+2024,Centro de los Heroes,1,centro de los heroes,metro-1,33334287,3738073,2030426,11,False
+2024,Centro de los Hroes,1,centro de los hroes,metro-1,2363778,251409,147918,1,False
+2024,Cnel  Rafael Fdez  D,2,cnel rafael fdez d,metro-2,1218581,114839,67240,4,False
+2024,Cnel Rafael Fdez D,2,cnel rafael fdez d,metro-2,10583938,1062274,512846,8,False
+2024,Concepcin Bona,2,concepcin bona,metro-2,2784821,354955,265347,1,False
+2024,Concepcion Bona,2,concepcion bona,metro-2,39290773,5731351,4074050,11,False
+2024,Eduardo Brito,2,eduardo brito,metro-2,10390732,1653867,1400249,12,True
+2024,Ercilia Pepin,2,ercilia pepin,metro-2,9103455,1268408,979933,11,False
+2024,Ercilia Pepn,2,ercilia pepn,metro-2,649500,86833,73240,1,False
+2024,Francisco Caamano,1,francisco caamano,metro-1,12627979,1172280,515861,11,False
+2024,Francisco Caamao,1,francisco caamao,metro-1,928647,80570,37382,1,False
+2024,Francisco G  Billini,2,francisco g billini,metro-2,914045,89750,63577,4,False
+2024,Francisco G Billini,2,francisco g billini,metro-2,7945193,825960,486347,8,False
+2024,Freddy Beras G,2,freddy beras g,metro-2,19459171,1977170,1137849,12,True
+2024,Gregorio Lupern,1,gregorio lupern,metro-1,820727,104520,75779,1,False
+2024,Gregorio Luperon,1,gregorio luperon,metro-1,11488518,1547370,1031925,11,False
+2024,Gregorio U  Gilbert,1,gregorio u gilbert,metro-1,1703159,224414,195534,4,False
+2024,Gregorio U Gilbert,1,gregorio u gilbert,metro-1,14777217,2090391,1463589,8,False
+2024,Hermanas Mirabal,1,hermanas mirabal,metro-1,10278504,1215969,626000,12,True
+2024,Horacio Vasquez,2,horacio vasquez,metro-2,4901091,679945,483261,11,False
+2024,Horacio Vsquez,2,horacio vsquez,metro-2,350083,46198,35488,1,False
+2024,Joaquin Balaguer,1,joaquin balaguer,metro-1,19582167,2191071,1449052,11,False
+2024,Joaqun Balaguer,1,joaqun balaguer,metro-1,1392278,147570,111540,1,False
+2024,Juan Bosch,1,juan bosch,metro-1,15197128,2161688,1595566,12,True
+2024,Juan P  Duarte,1,juan p duarte,metro-1,851919,104965,106391,4,False
+2024,Juan P  Duarte L2,2,juan p duarte l2,metro-2,679118,84032,82698,4,False
+2024,Juan P Duarte,1,juan p duarte,metro-1,7316781,973839,744448,8,False
+2024,Juan P Duarte L2,2,juan p duarte l2,metro-2,5776230,768207,587541,8,False
+2024,Juan U  Garcia S,2,juan u garcia s,metro-2,1198493,117276,91853,4,False
+2024,Juan U Garca S,2,juan u garca s,metro-2,763948,75702,51395,1,False
+2024,Juan U Garcia S,2,juan u garcia s,metro-2,9735995,1013608,591571,7,False
+2024,Los Tainos,1,los tainos,metro-1,19706994,2805088,2047591,11,False
+2024,Los Tanos,1,los tanos,metro-1,1406064,189095,152453,1,False
+2024,Mam Ting,1,mam ting,metro-1,3218024,428830,336890,1,False
+2024,Mama Tingo,1,mama tingo,metro-1,45543205,6361155,4560510,11,False
+2024,Manuel de Js  Galvan,2,manuel de js galvan,metro-2,943881,122560,114924,4,False
+2024,Manuel de Js Galvan,2,manuel de js galvan,metro-2,7437428,1056168,797569,7,False
+2024,Manuel de Js Galvn,2,manuel de js galvn,metro-2,599207,79330,67399,1,False
+2024,Mara Montez,2,mara montez,metro-2,3557659,462545,370886,1,False
+2024,Maria Montez,2,maria montez,metro-2,49834912,6807600,5015540,11,False
+2024,Mauricio Baez,2,mauricio baez,metro-2,5045559,650966,400913,11,False
+2024,Mauricio Bez,2,mauricio bez,metro-2,363307,43635,30217,1,False
+2024,Maximo Gomez,1,maximo gomez,metro-1,5279041,748539,568762,11,False
+2024,Mximo Gmez,1,mximo gmez,metro-1,377499,50929,42440,1,False
+2024,Pea Batlle,1,pea batlle,metro-1,659558,79137,48456,1,False
+2024,Pea Gmez,1,pea gmez,metro-1,1116074,161934,134098,1,False
+2024,Pedro F  Bono,2,pedro f bono,metro-2,1285601,121502,69042,4,False
+2024,Pedro F Bon,2,pedro f bon,metro-2,830634,79454,40939,1,False
+2024,Pedro F Bono,2,pedro f bono,metro-2,10332704,1052485,487079,7,False
+2024,Pedro L  Cedeno,1,pedro l cedeno,metro-1,523066,57507,40453,4,False
+2024,Pedro L Cedeno,1,pedro l cedeno,metro-1,4181078,493307,281557,7,False
+2024,Pedro L Cedeo,1,pedro l cedeo,metro-1,332404,37017,23890,1,False
+2024,Pedro Mir,2,pedro mir,metro-2,21055313,2647088,1886468,12,True
+2024,Pena Batlle,1,pena batlle,metro-1,9253992,1173443,650309,11,False
+2024,Pena Gomez,1,pena gomez,metro-1,15766278,2417342,1823568,11,False
+2024,Ramn Cceres,2,ramn cceres,metro-2,560528,88648,59419,1,False
+2024,Ramon Caceres,2,ramon caceres,metro-2,7903093,1321235,803371,11,False
+2024,Rosa Duarte,2,rosa duarte,metro-2,12256359,1729213,1405861,12,True
+2024,Trina de Moya,2,trina de moya,metro-2,8867988,989643,718458,12,True
+2024,Ulises F  Espaillat,2,ulises f espaillat,metro-2,1969409,195592,122209,4,False
+2024,Ulises F Espaillat,2,ulises f espaillat,metro-2,17229522,1854933,948516,8,False
+2024,amin abel,1,amin abel,metro-1,25103499,1855646,546886,11,False
+2024,amn abel,1,amn abel,metro-1,1878759,135833,40179,1,False
+2025,Casandra DamirOn,1,casandra damiron,metro-1,1605204,137666,72284,1,False
+2025,Casandra Damiron,1,casandra damiron,metro-1,12283154,1092078,578436,11,False
+2025,Centro de los HEroes,1,centro de los heroes,metro-1,4138540,461499,254081,1,False
+2025,Centro de los Heroes,1,centro de los heroes,metro-1,31581971,3586341,1972341,11,False
+2025,Cnel Rafael Fdez D,2,cnel rafael fdez d,metro-2,12198330,1227862,610423,12,True
+2025,ConcepciOn Bona,2,concepcion bona,metro-2,5216159,668631,453988,1,False
+2025,Concepcion Bona,2,concepcion bona,metro-2,39777099,5219700,3548879,11,False
+2025,Eduardo Brito,2,eduardo brito,metro-2,10486117,1712625,1399536,12,True
+2025,Ercilia PepIn,2,ercilia pepin,metro-2,1140321,156276,119176,1,False
+2025,Ercilia Pepin,2,ercilia pepin,metro-2,8705863,1215306,930631,11,False
+2025,Francisco CaamaNo,1,francisco caamano,metro-1,1452857,138310,63123,1,False
+2025,Francisco Caamano,1,francisco caamano,metro-1,11145093,1079738,493794,11,False
+2025,Francisco G Billini,2,francisco g billini,metro-2,9358362,964152,560862,12,True
+2025,Freddy Beras G,2,freddy beras g,metro-2,19460630,2010164,1132200,12,True
+2025,Gregorio LuperOn,1,gregorio luperon,metro-1,1402978,187395,125505,1,False
+2025,Gregorio Luperon,1,gregorio luperon,metro-1,10834399,1471873,992929,11,False
+2025,Gregorio U Gilbert,1,gregorio u gilbert,metro-1,16323826,2318067,1663357,12,True
+2025,Hermanas Mirabal,1,hermanas mirabal,metro-1,10729202,1252240,674837,12,True
+2025,Horacio Vasquez,2,horacio vasquez,metro-2,5214754,735259,509645,12,True
+2025,JoaquIn Balaguer,1,joaquin balaguer,metro-1,2412529,264538,175277,1,False
+2025,Joaquin Balaguer,1,joaquin balaguer,metro-1,18464064,2071891,1408631,11,False
+2025,Juan Bosch,1,juan bosch,metro-1,14857509,2146987,1572418,12,True
+2025,Juan P Duarte,1,juan p duarte,metro-1,8221912,1064368,844324,12,True
+2025,Juan P Duarte L2,2,juan p duarte l2,metro-2,7128771,889027,696463,12,True
+2025,Juan U GarcIa S,2,juan u garcia s,metro-2,1412657,146108,84374,1,False
+2025,Juan U Garcia S,2,juan u garcia s,metro-2,10769648,1139468,680397,11,False
+2025,Los TaInos,1,los tainos,metro-1,2451580,349447,247263,1,False
+2025,Los Tainos,1,los tainos,metro-1,18812488,2715381,1944947,11,False
+2025,Mama TingO,1,mama tingo,metro-1,5768332,782449,554987,1,False
+2025,Mama Tingo,1,mama tingo,metro-1,44476349,6142622,4401271,11,False
+2025,Manuel de Js Galvan,2,manuel de js galvan,metro-2,8786032,1288931,974078,12,True
+2025,MarIa Montez,2,maria montez,metro-2,6097007,828170,602058,1,False
+2025,Maria Montez,2,maria montez,metro-2,46580738,6459441,4700670,11,False
+2025,Mauricio Baez,2,mauricio baez,metro-2,5401735,689730,417645,12,True
+2025,Maximo GOmez,1,maximo gomez,metro-1,659944,99040,76422,1,False
+2025,Maximo Gomez,1,maximo gomez,metro-1,5020565,743076,577387,11,False
+2025,PeNa Batlle,1,pena batlle,metro-1,1145916,145332,79867,1,False
+2025,PeNa GOmez,1,pena gomez,metro-1,1899617,291072,215327,1,False
+2025,Pedro F BonO,2,pedro f bono,metro-2,1401481,137461,69823,1,False
+2025,Pedro F Bono,2,pedro f bono,metro-2,10678522,1084892,548275,11,False
+2025,Pedro L CedeNo,1,pedro l cedeno,metro-1,578170,69871,40181,1,False
+2025,Pedro L Cedeno,1,pedro l cedeno,metro-1,4415278,541706,316949,11,False
+2025,Pedro Mir,2,pedro mir,metro-2,20720168,2616084,1864268,12,True
+2025,Pena Batlle,1,pena batlle,metro-1,8747030,1128771,624164,11,False
+2025,Pena Gomez,1,pena gomez,metro-1,14625116,2280621,1708960,11,False
+2025,RamOn Caceres,2,ramon caceres,metro-2,961387,160439,94808,1,False
+2025,Ramon Caceres,2,ramon caceres,metro-2,7383859,1256166,746811,11,False
+2025,Rosa Duarte,2,rosa duarte,metro-2,11893608,1745486,1384930,12,True
+2025,Trina de Moya,2,trina de moya,metro-2,8749725,1019621,735506,12,True
+2025,Ulises F Espaillat,2,ulises f espaillat,metro-2,19421284,2073637,1091822,12,True
+2025,amIn abel,1,amin abel,metro-1,3051047,224861,68734,1,False
+2025,amin abel,1,amin abel,metro-1,23410233,1768634,536567,11,False
+2026,27 de Fedrero,2,27 de fedrero,metro-2,1868697,229940,136755,9,False
+2026,Amin Abel,1,amin abel,metro-1,17876485,1314999,485205,10,False
+2026,Casandra Damiron,1,casandra damiron,metro-1,9877742,879999,485019,10,False
+2026,Centro de los Heroes,1,centro de los heroes,metro-1,20528295,2348119,1343366,9,False
+2026,Centro de los Héroes,1,centro de los heroes,metro-1,4077785,455707,251320,1,False
+2026,Cnel Rafael Fdez D,2,cnel rafael fdez d,metro-2,8304621,854124,438380,10,False
+2026,Concepcion Bona,2,concepcion bona,metro-2,32202227,4255865,2953466,10,False
+2026,Eduardo Brito,2,eduardo brito,metro-2,7101466,1183770,975229,10,False
+2026,Ercilia Pepin,2,ercilia pepin,metro-2,6707270,972396,740052,10,False
+2026,Francisco Caamano,1,francisco caamano,metro-1,8379249,843264,397568,10,False
+2026,Francisco G Billini,2,francisco g billini,metro-2,6628577,674538,400270,10,False
+2026,Franklin Mieses Burgos,2,franklin mieses burgos,metro-2,1937303,182560,90302,9,False
+2026,Freddy Beras G,2,freddy beras g,metro-2,13557853,1410278,811929,10,False
+2026,Freddy Gaton Arce,2,freddy gaton arce,metro-2,1714222,222359,144133,9,False
+2026,Gregorio Luperon,1,gregorio luperon,metro-1,8189494,1163603,775801,10,False
+2026,Gregorio U Gilbert,1,gregorio u gilbert,metro-1,11316947,1661479,1183919,10,False
+2026,Hermanas Mirabal,1,hermanas mirabal,metro-1,6865572,857548,455223,10,False
+2026,Horacio Vasquez,2,horacio vasquez,metro-2,3495047,500287,349615,10,False
+2026,Joaquin Balaguer,1,joaquin balaguer,metro-1,14350489,1606787,1102762,10,False
+2026,Juan Bosch,1,juan bosch,metro-1,10225139,1476966,1066201,10,False
+2026,Juan P Duarte,1,juan p duarte,metro-1,4982370,694009,553378,10,False
+2026,Juan P Duarte L2,2,juan p duarte l2,metro-2,4579048,574285,433007,10,False
+2026,Juan U Garcia S,2,juan u garcia s,metro-2,8624011,947330,553974,10,False
+2026,Los Tainos,1,los tainos,metro-1,14255402,2098647,1503565,10,False
+2026,Mama Tingo,1,mama tingo,metro-1,36574893,5023697,3599793,10,False
+2026,Manuel de Js Galvan,2,manuel de js galvan,metro-2,5861225,867784,658556,10,False
+2026,Maria Montez,2,maria montez,metro-2,31669150,4620373,3553874,10,False
+2026,Mauricio Baez,2,mauricio baez,metro-2,3653957,488144,296288,10,False
+2026,Maximo Gomez,1,maximo gomez,metro-1,3796473,539582,417622,10,False
+2026,Pablo Adon Guzman,2,pablo adon guzman,metro-2,5345835,628167,376519,9,False
+2026,Pedro F Bono,2,pedro f bono,metro-2,8524045,893882,445106,10,False
+2026,Pedro L Cedeno,1,pedro l cedeno,metro-1,3312064,411222,243497,10,False
+2026,Pedro Martinez,2,pedro martinez,metro-2,1933390,230981,128270,9,False
+2026,Pedro Mir,2,pedro mir,metro-2,14285464,1865098,1351266,10,False
+2026,Pena Batlle,1,pena batlle,metro-1,6774074,897599,504303,10,False
+2026,Pena Gomez,1,pena gomez,metro-1,11483183,1831460,1350916,10,False
+2026,Ramon Caceres,2,ramon caceres,metro-2,5657319,985873,592071,10,False
+2026,Rosa Duarte,2,rosa duarte,metro-2,8004352,1220988,982413,10,False
+2026,Trina de Moya,2,trina de moya,metro-2,5306945,686954,495916,10,False
+2026,Ulises F Espaillat,2,ulises f espaillat,metro-2,14181725,1543619,834517,10,False
