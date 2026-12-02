@@ -1,0 +1,21 @@
+﻿Dimensión,Relación,Método,n,r,valor p,Intensidad,Significativa (p < 0.05)
+SITP,Buses hábil vs. pasajeros diarios hábil (entre corredores),Pearson,18,0.98,0.0,muy fuerte positiva,Sí
+SITP,Pagos en efectivo vs. pasajeros totales,Pearson,18,1.0,0.0,muy fuerte positiva,Sí
+SITP,Pagos EMV vs. pasajeros totales,Spearman,18,-0.4,0.0987,moderada negativa,No
+SITP,Demanda hábil vs. demanda de festivos,Spearman,24,0.92,0.0,muy fuerte positiva,Sí
+Metro/Teleférico,"Línea 1 vs. Línea 2 (laborables, por hora y mes)",Pearson,1240,0.97,0.0,muy fuerte positiva,Sí
+Metro/Teleférico,Laborables vs. sábados en Línea 1,Pearson,1240,0.77,0.0,fuerte positiva,Sí
+Metro/Teleférico,Laborables vs. festivos en Línea 1,Pearson,1240,0.75,0.0,fuerte positiva,Sí
+Metro/Teleférico,Laborables Línea 1 vs. Teleférico,Pearson,1238,0.74,0.0,fuerte positiva,Sí
+Metro/Teleférico,Festivos Línea 1 vs. Teleférico,Pearson,1231,0.71,0.0,fuerte positiva,Sí
+Metro (peajes),Línea 1 vs. Línea 2 (flujo mensual válido),Pearson,91,0.8,0.0,muy fuerte positiva,Sí
+Metro (peajes),Peaje laborables vs. sábados entre estaciones,Spearman,44,0.9,0.0,muy fuerte positiva,Sí
+Metro (peajes),Peaje laborables vs. festivos entre estaciones,Spearman,44,0.7,0.0,fuerte positiva,Sí
+Cruce movilidad-seguridad,Metro anual vs. fallecidos nacionales (2018-2025),Spearman,8,0.83,0.0102,muy fuerte positiva,Sí
+Cruce movilidad-seguridad,Metro anual vs. fallecidos Gran Santo Domingo (2018-2025),Spearman,8,0.79,0.0208,fuerte positiva,Sí
+Cruce movilidad-seguridad,"Metro vs. fallecidos nacionales, sin 2020-2021",Pearson,6,0.95,0.0034,muy fuerte positiva,Sí
+Infraestructura-socioeconomía,Estaciones por 10 mil hogares vs. índice de calidad de vida,Spearman,8,0.71,0.0496,fuerte positiva,Sí
+Infraestructura-socioeconomía,Estaciones por 100 km² vs. hogares por km²,Spearman,8,0.95,0.0003,muy fuerte positiva,Sí
+Infraestructura-socioeconomía,Total de hogares vs. número de estaciones,Spearman,8,0.79,0.0208,fuerte positiva,Sí
+Calidad de vida,Ocupación vs. educación media/superior,Spearman,8,1.0,0.0,muy fuerte positiva,Sí
+Calidad de vida,Hogares por km² vs. índice de calidad de vida,Spearman,8,0.79,0.0208,fuerte positiva,Sí
